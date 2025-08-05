@@ -1,0 +1,134 @@
+  body {  
+    font-family:-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Ubuntu,Cantarell,Arial,sans-serif,Apple Color Emoji,Segoe UI Emoji,Segoe UI Symbol;
+  }  
+body { 
+    background-color: #fff; 
+    font-family: -apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Ubuntu,Cantarell,Arial,sans-serif,Apple Color Emoji,Segoe UI Emoji,Segoe UI Symbol; 
+    margin: 0 auto; 
+    padding: 0;
+} 
+
+html { 
+    scroll-behavior: smooth;
+} 
+
+.bJQHmH {
+    fill: transparent;
+}
+
+.aUkYHW { 
+    background: #f5f7f9; 
+    border-radius: 12px; 
+    display: flex; 
+    flex: 1; 
+    padding: 32px 48px;
+} 
+
+.bUkYHW { 
+    margin: -8px 0 -14px -10px;
+} 
+
+.cUkYHW { 
+    display: flex; 
+    flex-direction: column; 
+    justify-content: center; 
+    margin-left: 38px; 
+    margin-top: 8px;
+} 
+
+.aJQHmH { 
+    height: 172px; 
+    transform: rotate(-90deg); 
+    width: 172px;
+} 
+
+.dUkYHW { 
+    margin-bottom: 8px; 
+    position: relative;
+} 
+
+.dUkYHW:before { 
+    border-radius: 50%; 
+    content: ""; 
+    height: 12px; 
+    left: -22px; 
+    position: absolute; 
+    top: 2px; 
+    width: 12px;
+} 
+
+.eUkYHW:before { 
+    background: #4a90e2;
+} 
+
+.fUkYHW:before { 
+    background: #f6bf65;
+} 
+
+.gUkYHW:before { 
+    background: repeating-linear-gradient(-50deg,rgba(47,194,110,.2),rgba(47,194,110,.2) 2px,#2fc26e 0,#2fc26e 4px); 
+    border: 1px solid #0cc44d; 
+    box-sizing: border-box;
+} 
+
+.hUkYHW { 
+    font-size: 13px; 
+    line-height: 16px;
+} 
+
+.hUkYHW { 
+    color: #898991; 
+    margin: 0 0 2px;
+} 
+
+.iUkYHW { 
+    font-size: 13px; 
+    line-height: 16px;
+} 
+
+.iUkYHW { 
+    color: rgba(3,3,6,.88); 
+    margin: 0;
+} 
+
+.jUkYHW { 
+    position: absolute; 
+    transform: translateY(-2px);
+} 
+
+.acCxFZ { 
+    -webkit-appearance: none; 
+    -moz-appearance: none; 
+    appearance: none; 
+    border: 0; 
+    outline: 0;
+} 
+
+.acCxFZ { 
+    background-color: transparent; 
+    border-radius: 10px; 
+    display: inline-block; 
+    height: 24px; 
+    margin: 0; 
+    padding: 3px;
+} 
+
+.acCxFZ { 
+    -webkit-appearance: none; 
+    -moz-appearance: none; 
+    appearance: none; 
+    background-color: transparent; 
+    border: 0; 
+    border-radius: 10px; 
+    display: inline-block; 
+    height: 24px; 
+    margin: 0; 
+    outline: 0; 
+    padding: 3px;
+} 
+
+.jUkYHW svg g  { 
+    fill: #898991;
+} 
+
+

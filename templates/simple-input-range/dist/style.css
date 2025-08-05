@@ -1,0 +1,27 @@
+body {
+  display: flex;
+  width: 100vw;
+  height: 100vh;
+  background-color: #f44336;
+  align-items: center;
+  justify-content: center;
+}
+.slider {
+  -webkit-appearance: none;
+     -moz-appearance: none;
+          appearance: none;
+  width: 10rem;
+  height: 0.25rem;
+  outline: none;
+  border-radius: 0.25rem;
+}
+.slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+          appearance: none;
+  width: 1.5rem;
+  height: 1.5rem;
+  background-color: #f44336;
+  border: 0.25rem solid #fff;
+  border-radius: 1rem;
+  cursor: pointer;
+}

@@ -1,0 +1,899 @@
+@font-face {
+  font-family: Porsche Next;
+  font-style: normal;
+  font-weight: 700;
+  src: url('./fonts/porsche-next-arabic-bold.1796b39.woff2') format('woff2');
+  unicode-range: U+0600-0671, U+06A1, U+06A4, U+06BA, U+06CC, U+06D5, U+06F8,
+    U+06F9;
+  font-display: swap;
+}
+@font-face {
+  font-family: Porsche Next;
+  font-style: normal;
+  font-weight: 400;
+  src: url('./fonts/porsche-next-arabic-regular.413b375.woff2') format('woff2');
+  unicode-range: U+0600-0671, U+06A1, U+06A4, U+06BA, U+06CC, U+06D5, U+06F8,
+    U+06F9;
+  font-display: swap;
+}
+@font-face {
+  font-family: Porsche Next;
+  font-style: normal;
+  font-weight: 700;
+  src: url('./fonts/porsche-next-cyril-bold.4cb90bb.woff2') format('woff2');
+  unicode-range: U+0400-04FF;
+  font-display: swap;
+}
+@font-face {
+  font-family: Porsche Next;
+  font-style: normal;
+  font-weight: 400;
+  src: url('./fonts/porsche-next-cyril-regular.b845952.woff2') format('woff2');
+  unicode-range: U+0400-04FF;
+  font-display: swap;
+}
+@font-face {
+  font-family: Porsche Next;
+  font-style: normal;
+  font-weight: 600;
+  src: url('./fonts/porsche-next-cyril-semi-bold.378f7d5.woff2') format('woff2');
+  unicode-range: U+0400-04FF;
+  font-display: swap;
+}
+@font-face {
+  font-family: Porsche Next;
+  font-style: normal;
+  font-weight: 700;
+  src: url('./fonts/porsche-next-greek-bold.d2546b1.woff2') format('woff2');
+  unicode-range: U+0370-03FF;
+  font-display: swap;
+}
+@font-face {
+  font-family: Porsche Next;
+  font-style: normal;
+  font-weight: 400;
+  src: url('./fonts/porsche-next-greek-regular.0b3d9b3.woff2') format('woff2');
+  unicode-range: U+0370-03FF;
+  font-display: swap;
+}
+@font-face {
+  font-family: Porsche Next;
+  font-style: normal;
+  font-weight: 600;
+  src: url('./fonts/porsche-next-greek-semi-bold.f3a9ae0.woff2') format('woff2');
+  unicode-range: U+0370-03FF;
+  font-display: swap;
+}
+@font-face {
+  font-family: Porsche Next;
+  font-style: normal;
+  font-weight: 700;
+  src: url('./fonts/porsche-next-latin-bold.0fbdc6d.woff2') format('woff2');
+  unicode-range: U+0020-007F, U+0080-00FF, U+0100-017F, U+0180-024F, U+0250-02AF,
+    U+02B0-02FF, U+0300-036F, U+1E00-1EFF, U+2000-206F, U+2070-209F, U+20A0-20CF,
+    U+2100-214F, U+2150-218F, U+2190-21FF, U+2200-22FF, U+25A0-25FF, U+2600-26FF,
+    U+FB00-FB4F, U+FE70-FEFF;
+  font-display: swap;
+}
+@font-face {
+  font-family: Porsche Next;
+  font-style: normal;
+  font-weight: 400;
+  src: url('./fonts/porsche-next-latin-regular.b8f1c20.woff2') format('woff2');
+  unicode-range: U+0020-007F, U+0080-00FF, U+0100-017F, U+0180-024F, U+0250-02AF,
+    U+02B0-02FF, U+0300-036F, U+1E00-1EFF, U+2000-206F, U+2070-209F, U+20A0-20CF,
+    U+2100-214F, U+2150-218F, U+2190-21FF, U+2200-22FF, U+25A0-25FF, U+2600-26FF,
+    U+FB00-FB4F, U+FE70-FEFF;
+  font-display: swap;
+}
+@font-face {
+  font-family: Porsche Next;
+  font-style: normal;
+  font-weight: 600;
+  src: url('./fonts/porsche-next-latin-semi-bold.b5f6fca.woff2') format('woff2');
+  unicode-range: U+0020-007F, U+0080-00FF, U+0100-017F, U+0180-024F, U+0250-02AF,
+    U+02B0-02FF, U+0300-036F, U+1E00-1EFF, U+2000-206F, U+2070-209F, U+20A0-20CF,
+    U+2100-214F, U+2150-218F, U+2190-21FF, U+2200-22FF, U+25A0-25FF, U+2600-26FF,
+    U+FB00-FB4F, U+FE70-FEFF;
+  font-display: swap;
+}
+@font-face {
+  font-family: Porsche Next;
+  font-style: normal;
+  font-weight: 700;
+  src: url('./fonts/porsche-next-pashto-bold.f30f194.woff2') format('woff2');
+  unicode-range: U+067C, U+067E, U+0681, U+0682, U+0685, U+0686, U+0689, U+067C,
+    U+0693, U+0696, U+0698, U+069A, U+06A9, U+06AB, U+06AF, U+06BC, U+06CD,
+    U+06D0;
+  font-display: swap;
+}
+@font-face {
+  font-family: Porsche Next;
+  font-style: normal;
+  font-weight: 400;
+  src: url('./fonts/porsche-next-pashto-regular.3989814.woff2') format('woff2');
+  unicode-range: U+067C, U+067E, U+0681, U+0682, U+0685, U+0686, U+0689, U+067C,
+    U+0693, U+0696, U+0698, U+069A, U+06A9, U+06AB, U+06AF, U+06BC, U+06CD,
+    U+06D0;
+  font-display: swap;
+}
+@font-face {
+  font-family: Porsche Next;
+  font-style: normal;
+  font-weight: 700;
+  src: url('./fonts/porsche-next-thai-bold.b9e9f23.woff2') format('woff2');
+  unicode-range: U+0E00-0E7F;
+  font-display: swap;
+}
+@font-face {
+  font-family: Porsche Next;
+  font-style: normal;
+  font-weight: 400;
+  src: url('./fonts/porsche-next-thai-regular.ac04c30.woff2') format('woff2');
+  unicode-range: U+0E00-0E7F;
+  font-display: swap;
+}
+@font-face {
+  font-family: Porsche Next;
+  font-style: normal;
+  font-weight: 600;
+  src: url('./fonts/porsche-next-thai-semi-bold.8d53572.woff2') format('woff2');
+  unicode-range: U+0E00-0E7F;
+  font-display: swap;
+}
+@font-face {
+  font-family: Porsche Next;
+  font-style: normal;
+  font-weight: 700;
+  src: url('./fonts/porsche-next-urdu-bold.49a86a4.woff2') format('woff2');
+  unicode-range: U+0679, U+0688, U+0691, U+06BE, U+06C0-06C3, U+06D2-06D5,
+    U+06F0-06F9;
+  font-display: swap;
+}
+@font-face {
+  font-family: Porsche Next;
+  font-style: normal;
+  font-weight: 400;
+  src: url('./fonts/porsche-next-urdu-regular.ad23819.woff2') format('woff2');
+  unicode-range: U+0679, U+0688, U+0691, U+06BE, U+06C0-06C3, U+06D2-06D5,
+    U+06F0-06F9;
+  font-display: swap;
+}
+body {
+  font-family: 'Porsche Next', 'Arial Narrow', Arial, 'Heiti SC', SimHei,
+    sans-serif;
+  line-height: calc(6px + 2.125ex);
+  letter-spacing: normal;
+  font-weight: 400;
+}
+body {
+  /* CSS Variables that may have been missed get put on body */
+  --p-model-signature-color: #fff;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Porsche Next', 'Arial Narrow', Arial, 'Heiti SC', SimHei,
+    sans-serif;
+  line-height: calc(6px + 2.125ex);
+  letter-spacing: normal;
+  text-size-adjust: none;
+  -webkit-text-size-adjust: none;
+}
+
+body {
+  margin-block: 0;
+  margin-inline: 0;
+  padding-block: 0;
+  padding-inline: 0;
+}
+
+body {
+  font-weight: 400;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  margin: 0;
+  padding: 0;
+  font-family: 'Porsche Next', 'Arial Narrow', Arial, 'Heiti SC', SimHei,
+    sans-serif;
+  line-height: calc(6px + 2.125ex);
+  letter-spacing: normal;
+  text-size-adjust: none;
+  -webkit-text-size-adjust: none;
+}
+
+.hydrated {
+  visibility: inherit;
+}
+
+:root {
+  --pcom-expected-p-link-height: 54px;
+  --pcom-cta-padding-top: var(--pcom-spacing-medium);
+  --pcom-expected-cta-block-height: calc(
+    var(--pcom-cta-padding-top) + var(--pcom-expected-p-link-height)
+  );
+}
+
+:root {
+  --pcom-spacing-small: clamp(8px, 0.5vw + 6px, 16px);
+  --pcom-spacing-medium: clamp(16px, 1.25vw + 12px, 36px);
+  --pcom-spacing-xx-large: clamp(80px, 7.5vw + 56px, 200px);
+}
+
+.DesktopCarRange__wrapper__39c55 {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--pcom-spacing-medium);
+  justify-content: center;
+  margin: 0 auto;
+  max-width: 1880px;
+  width: 92vw;
+}
+
+.DesktopCarRangeTile__tile__31097 {
+  border-radius: 8px;
+  cursor: pointer;
+  height: 45vw;
+  overflow: hidden;
+  position: relative;
+  width: 100%;
+}
+
+@media (min-width: 1300px) {
+  .DesktopCarRangeTile__tile__31097 {
+    height: calc(7vh + 39vw);
+  }
+}
+
+.DesktopCarRange__item__39c55 {
+  box-sizing: border-box;
+  transition: width 0.6s cubic-bezier(0, 0, 0.2, 1);
+  width: calc(
+    50% - var(--pcom-spacing-medium) / 2 - var(--pcom-spacing-medium)
+  );
+}
+
+.DesktopCarRange__item__39c55:nth-child(2n + 1) {
+  margin-left: var(--pcom-spacing-medium);
+}
+
+.DesktopCarRange__item__39c55:nth-child(2n) {
+  margin-right: var(--pcom-spacing-medium);
+}
+
+.DesktopCarRangeTile__clickableArea__31097 {
+  box-sizing: border-box;
+  height: 100%;
+  position: absolute;
+  width: 100%;
+  z-index: 11;
+}
+
+:host {
+  display: inline-block;
+  vertical-align: top;
+  max-width: 100%;
+  max-height: 100%;
+  width: var(--p-model-signature-width, 94px);
+  height: var(--p-model-signature-height, auto);
+  mask: url('./images/911.b68f913.svg') left top / contain no-repeat !important;
+  aspect-ratio: 94 / 36 !important;
+  background: var(--p-model-signature-color, #fbfcff) !important;
+  color-scheme: light dark !important;
+}
+
+.DesktopCarRangeTile__signature__31097 {
+  left: 0;
+  margin: var(--pcom-spacing-medium) auto;
+  position: absolute;
+  right: 0;
+  top: 0;
+  z-index: 6;
+  --p-model-signature-color: #fff;
+}
+
+.DesktopCarRangeTile__tileGradient__31097 {
+  background: linear-gradient(
+    180deg,
+    rgba(0, 0, 0, 0.8) 0,
+    rgba(0, 0, 0, 0.8) 8.1%,
+    rgba(0, 0, 0, 0.8) 15.5%,
+    rgba(0, 0, 0, 0.8) 22.5%,
+    rgba(0, 0, 0, 0.78) 29%,
+    rgba(0, 0, 0, 0.73) 35.3%,
+    rgba(0, 0, 0, 0.67) 41.2%,
+    rgba(0, 0, 0, 0.6) 47.1%,
+    rgba(0, 0, 0, 0.52) 52.9%,
+    rgba(0, 0, 0, 0.44) 58.8%,
+    rgba(0, 0, 0, 0.33) 64.7%,
+    rgba(0, 0, 0, 0.22) 71%,
+    rgba(0, 0, 0, 0.12) 77.5%,
+    rgba(0, 0, 0, 0.05) 84.5%,
+    rgba(0, 0, 0, 0.011) 91.9%,
+    transparent
+  );
+  height: 20%;
+  position: absolute;
+  width: 100%;
+  z-index: 5;
+}
+
+.DesktopCarRangeTile__tileMedia__31097 {
+  height: 100%;
+}
+
+.DesktopCarRangeTile__contentWrapper__31097 {
+  bottom: 0;
+  box-sizing: border-box;
+  display: flex;
+  justify-content: space-between;
+  margin: var(--pcom-spacing-medium) 0;
+  padding: 0 var(--pcom-spacing-medium);
+  position: absolute;
+  width: 100%;
+  z-index: 13;
+}
+
+.DesktopCarRangeTile__tileGradientBottom__31097 {
+  background: linear-gradient(
+    0deg,
+    rgba(0, 0, 0, 0.8) 0,
+    rgba(0, 0, 0, 0.8) 8.1%,
+    rgba(0, 0, 0, 0.8) 15.5%,
+    rgba(0, 0, 0, 0.8) 22.5%,
+    rgba(0, 0, 0, 0.78) 29%,
+    rgba(0, 0, 0, 0.73) 35.3%,
+    rgba(0, 0, 0, 0.67) 41.2%,
+    rgba(0, 0, 0, 0.6) 47.1%,
+    rgba(0, 0, 0, 0.52) 52.9%,
+    rgba(0, 0, 0, 0.44) 58.8%,
+    rgba(0, 0, 0, 0.33) 64.7%,
+    rgba(0, 0, 0, 0.22) 71%,
+    rgba(0, 0, 0, 0.12) 77.5%,
+    rgba(0, 0, 0, 0.05) 84.5%,
+    rgba(0, 0, 0, 0.011) 91.9%,
+    transparent
+  );
+  bottom: 0;
+  height: 20%;
+  left: 0;
+  position: absolute;
+  right: 0;
+  width: 100%;
+  z-index: 5;
+}
+
+:host {
+  display: inline-block;
+  vertical-align: top;
+  max-width: 100%;
+  max-height: 100%;
+  width: var(--p-model-signature-width, 79px);
+  height: var(--p-model-signature-height, auto);
+  mask: url('./images/718.493a9e3.svg') left top / contain no-repeat !important;
+  aspect-ratio: 79 / 36 !important;
+  background: var(--p-model-signature-color, #fbfcff) !important;
+  color-scheme: light dark !important;
+}
+
+:host {
+  display: inline-block;
+  vertical-align: top;
+  max-width: 100%;
+  max-height: 100%;
+  width: var(--p-model-signature-width, 167px);
+  height: var(--p-model-signature-height, auto);
+  mask: url('./images/taycan.df444c6.svg') left top / contain no-repeat !important;
+  aspect-ratio: 167 / 36 !important;
+  background: var(--p-model-signature-color, #fbfcff) !important;
+  color-scheme: light dark !important;
+}
+
+:host {
+  display: inline-block;
+  vertical-align: top;
+  max-width: 100%;
+  max-height: 100%;
+  width: var(--p-model-signature-width, 260px);
+  height: var(--p-model-signature-height, auto);
+  mask: url('./images/panamera.6dae809.svg') left top / contain no-repeat !important;
+  aspect-ratio: 260 / 36 !important;
+  background: var(--p-model-signature-color, #fbfcff) !important;
+  color-scheme: light dark !important;
+}
+
+:host {
+  display: inline-block;
+  vertical-align: top;
+  max-width: 100%;
+  max-height: 100%;
+  width: var(--p-model-signature-width, 196px);
+  height: var(--p-model-signature-height, auto);
+  mask: url('./images/macan.a1844f4.svg') left top / contain no-repeat !important;
+  aspect-ratio: 196 / 36 !important;
+  background: var(--p-model-signature-color, #fbfcff) !important;
+  color-scheme: light dark !important;
+}
+
+:host {
+  display: inline-block;
+  vertical-align: top;
+  max-width: 100%;
+  max-height: 100%;
+  width: var(--p-model-signature-width, 245px);
+  height: var(--p-model-signature-height, auto);
+  mask: url('./images/cayenne.2556201.svg') left top / contain no-repeat !important;
+  aspect-ratio: 245 / 36 !important;
+  background: var(--p-model-signature-color, #fbfcff) !important;
+  color-scheme: light dark !important;
+}
+
+.PcomVideo__root__74271 {
+  width: 100%;
+}
+
+@media (min-width: 0px) {
+  .PcomVideo__aspect-ratio-base__74271 {
+    aspect-ratio: var(--pcom-video-aspect-ratio-base);
+  }
+}
+
+@media (min-width: 760px) {
+  .PcomVideo__aspect-ratio-s__74271 {
+    aspect-ratio: var(--pcom-video-aspect-ratio-s);
+  }
+}
+
+.DesktopCarRangeTile__video__31097 {
+  left: 50%;
+  position: absolute;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  width: calc(
+    100% * var(--pcom-background-video-width-multiplier, 1)
+  ) !important;
+  z-index: -2;
+}
+
+.DesktopCarRangeTile__contentWrapper__31097
+  .DesktopCarRangeTile__buttonsWrapper__31097 {
+  align-items: flex-end;
+  display: flex;
+  gap: var(--pcom-spacing-small);
+  justify-content: flex-end;
+  z-index: 14;
+}
+
+.PcomVideoPlyr__nativeVideoWrapper__53115 {
+  display: contents;
+}
+
+.DesktopCarRangeTile__contentWrapper__31097
+  .DesktopCarRangeTile__infoWrapper__31097
+  .DesktopCarRangeTile__fuelTag__31097 {
+  display: flex;
+  gap: var(--pcom-spacing-small);
+  margin-bottom: var(--pcom-spacing-small);
+  opacity: 1;
+}
+
+.DesktopCarRangeTile__contentWrapper__31097
+  .DesktopCarRangeTile__infoWrapper__31097
+  .DesktopCarRangeTile__textWrapper__31097 {
+  display: flex;
+  justify-content: space-between;
+}
+
+:host {
+  display: inline-block;
+  width: auto;
+  vertical-align: top;
+  transform: translate3d(0px, 0px, 0px) !important;
+  outline: 0px !important;
+  color-scheme: light dark !important;
+}
+
+.DesktopCarRangeTile__contentWrapper__31097
+  .DesktopCarRangeTile__buttonsWrapper__31097
+  .DesktopCarRangeTile__exploreButton__31097 {
+  border: 1px solid transparent;
+  padding: 5px;
+  z-index: 15;
+}
+
+.plyr {
+  -moz-osx-font-smoothing: grayscale;
+  -webkit-font-smoothing: antialiased;
+  align-items: center;
+  direction: ltr;
+  display: flex;
+  flex-direction: column;
+  font-family: Porsche Next, Arial Narrow, Arial, Heiti SC, SimHei, sans-serif;
+  font-variant-numeric: tabular-nums;
+  font-weight: 400;
+  line-height: 1.5;
+  max-width: 100%;
+  min-width: 200px;
+  position: relative;
+  text-shadow: none;
+  transition: box-shadow 0.3s ease;
+  z-index: 0;
+}
+
+.plyr--full-ui {
+  box-sizing: border-box;
+}
+
+.plyr--video {
+  overflow: hidden;
+}
+
+:host {
+  display: inline-flex;
+  vertical-align: top;
+  white-space: nowrap;
+  color-scheme: light dark !important;
+}
+
+:host {
+  display: block;
+  color-scheme: light dark !important;
+}
+
+.DesktopCarRangeTile__contentWrapper__31097
+  .DesktopCarRangeTile__infoWrapper__31097
+  .DesktopCarRangeTile__textWrapper__31097
+  .DesktopCarRangeTile__description__31097 {
+  hyphens: none;
+  max-width: 22em;
+  opacity: 1;
+}
+
+.DesktopCarRangeTile__hide__31097 {
+  animation: DesktopCarRangeTile__hide__31097 0.4s cubic-bezier(0, 0, 0.2, 1)
+    forwards;
+  opacity: 0;
+}
+
+.DesktopCarRangeTile__contentWrapper__31097
+  .DesktopCarRangeTile__buttonsWrapper__31097
+  .DesktopCarRangeTile__exploreButton__31097
+  .DesktopCarRangeTile__ctaText__31097 {
+  padding-top: 1px;
+}
+
+.plyr--full-ui * {
+  box-sizing: inherit;
+}
+
+.plyr__controls {
+  align-items: center;
+  display: flex;
+  justify-content: flex-end;
+  text-align: center;
+}
+
+.plyr__controls:empty {
+  display: none;
+}
+
+.plyr--video .plyr__controls {
+  border-bottom-left-radius: inherit;
+  border-bottom-right-radius: inherit;
+  bottom: 0;
+  color: var(--plyr-video-control-color, #fff);
+  left: 0;
+  padding: calc(var(--plyr-control-spacing, 10px) / 2);
+  padding-top: calc(var(--plyr-control-spacing, 10px) * 2);
+  position: absolute;
+  right: 0;
+  transition: opacity 0.4s ease-in-out, transform 0.4s ease-in-out;
+  z-index: 3;
+}
+
+@media (min-width: 480px) {
+  .plyr--video .plyr__controls {
+    padding: var(--plyr-control-spacing, 10px);
+    padding-top: calc(var(--plyr-control-spacing, 10px) * 3.5);
+  }
+}
+
+.plyr--video .plyr__controls {
+  background: linear-gradient(transparent, #00000080);
+  padding-bottom: 7%;
+  padding-left: 7%;
+  padding-right: 7%;
+}
+
+.plyr--full-ui *,
+.plyr--full-ui ::after,
+.plyr--full-ui ::before {
+  box-sizing: inherit;
+}
+
+.plyr--full-ui *,
+.plyr--full-ui ::after,
+.plyr--full-ui ::before {
+  box-sizing: inherit;
+}
+
+.plyr__video-wrapper {
+  background: var(--plyr-video-background, transparent);
+  border-radius: inherit;
+  height: 100%;
+  margin: auto;
+  overflow: hidden;
+  position: relative;
+  width: 100%;
+}
+
+.plyr__video-wrapper--fixed-ratio {
+  aspect-ratio: 16/9;
+}
+
+.plyr__captions {
+  animation: plyr-fade-in 0.3s ease;
+  bottom: 0;
+  display: none;
+  font-size: clamp(0.81rem, 0.23vw + 0.77rem, 0.88rem);
+  left: 0;
+  padding: var(--plyr-control-spacing, 10px);
+  position: absolute;
+  text-align: center;
+  transition: transform 0.4s ease-in-out;
+  width: 100%;
+}
+
+@media (min-width: 480px) {
+  .plyr__captions {
+    font-size: 1rem;
+    padding: calc(var(--plyr-control-spacing, 10px) * 2);
+  }
+}
+
+@media (min-width: 768px) {
+  .plyr__captions {
+    font-size: clamp(1.13rem, 0.21vw + 1.08rem, 1.33rem);
+  }
+}
+
+span {
+  position: relative;
+  display: flex;
+  gap: 2px;
+  padding: 1px 6px;
+  border-radius: 4px;
+  font: 400 clamp(0.81rem, 0.77rem + 0.23vw, 0.88rem) / calc(2.125ex + 6px)
+      'Porsche Next',
+    'Arial Narrow', Arial, 'Heiti SC', SimHei, sans-serif;
+  color: rgb(1, 2, 5);
+  background: rgba(215, 215, 218, 0.35);
+  backdrop-filter: blur(32px);
+  transition: color var(--p-transition-duration, 0.25s)
+      cubic-bezier(0.25, 0.1, 0.25, 1),
+    background-color var(--p-transition-duration, 0.25s)
+      cubic-bezier(0.25, 0.1, 0.25, 1),
+    backdrop-filter var(--p-transition-duration, 0.25s)
+      cubic-bezier(0.25, 0.1, 0.25, 1);
+}
+
+.PcomVideoPlyr__nativeVideo__53115 {
+  height: auto;
+  vertical-align: top;
+  width: 100%;
+}
+
+.plyr video {
+  display: block;
+  height: 100%;
+  width: 100%;
+}
+
+.plyr__video-wrapper--fixed-ratio video {
+  border: 0;
+  height: 100%;
+  left: 0;
+  position: absolute;
+  top: 0;
+  width: 100%;
+}
+
+.DesktopCarRangeTile__paused__31097 * > video {
+  animation: DesktopCarRangeTile__hide__31097 0.4s cubic-bezier(0, 0, 0.2, 1);
+  opacity: 0;
+}
+
+.plyr--paused.plyr__poster-enabled video {
+  opacity: 0;
+}
+
+.plyr__poster {
+  background-color: var(--plyr-video-background, transparent);
+  background-position: 50% 50%;
+  background-repeat: no-repeat;
+  background-size: contain;
+  height: 100%;
+  left: 0;
+  opacity: 0;
+  position: absolute;
+  top: 0;
+  transition: opacity 0.2s ease;
+  width: 100%;
+  z-index: 1;
+}
+
+.plyr__video-wrapper .plyr__poster {
+  background-size: cover;
+}
+
+.PcomVideoPlyr__disablePointer__53115 .plyr__poster {
+  pointer-events: none;
+}
+
+.desktopMediaStyle .plyr__poster {
+  animation: fadeOut 0.6s ease-in-out forwards;
+}
+
+.plyr--paused.plyr__poster-enabled .plyr__poster {
+  animation: fadeIn 0.6s ease-in-out forwards;
+  opacity: 1;
+}
+
+@keyframes DesktopCarRangeTile__hide__31097 {
+  0% {
+    opacity: 1;
+    opacity: 1;
+  }
+  100% {
+    opacity: 0;
+    opacity: 0;
+  }
+}
+@keyframes fadeIn {
+  0% {
+    opacity: 0;
+    opacity: 0;
+  }
+  100% {
+    opacity: 1;
+    opacity: 1;
+  }
+}
+/* These were inline style tags. Uses id+class to override almost everything */
+#style-BKkhe.style-BKkhe {
+  --pcom-background-video-width-multiplier: 1.2702292650033713;
+  --pcom-video-aspect-ratio-base: 1280 / 1024;
+  --pcom-video-aspect-ratio-s: 1280 / 1024;
+}
+#style-6kizw.style-6kizw {
+  aspect-ratio: 5 / 4;
+}
+#style-mbRao.style-mbRao {
+  background-image: url('https://a.storyblok.com/f/338913/1280x1024/b7f3c2d593/911-desktop_5-4.jpg/m/1280x1024/filters:format(webp)');
+}
+#style-qi2Nv.style-qi2Nv {
+  --pcom-background-video-width-multiplier: 1.218293378056935;
+  --pcom-video-aspect-ratio-base: 1280 / 1024;
+  --pcom-video-aspect-ratio-s: 1280 / 1024;
+}
+#style-Gs4Qp.style-Gs4Qp {
+  aspect-ratio: 5 / 4;
+}
+#style-Hh4Op.style-Hh4Op {
+  background-image: url('https://a.storyblok.com/f/338913/1280x1024/f8ad827507/718-desktop_5-4.jpg/m/1280x1024/filters:format(webp)');
+}
+#style-ympHx.style-ympHx {
+  --pcom-background-video-width-multiplier: 1.2437193661735413;
+  --pcom-video-aspect-ratio-base: 1280 / 1024;
+  --pcom-video-aspect-ratio-s: 1280 / 1024;
+}
+#style-s7MxY.style-s7MxY {
+  aspect-ratio: 5 / 4;
+}
+#style-S47qR.style-S47qR {
+  background-image: url('https://a.storyblok.com/f/338913/1280x1024/e178b7a186/taycan-desktop_5-4.jpg/m/1280x1024/filters:format(webp)');
+}
+#style-8tWeK.style-8tWeK {
+  --pcom-background-video-width-multiplier: 1.2437193661735413;
+  --pcom-video-aspect-ratio-base: 1280 / 1024;
+  --pcom-video-aspect-ratio-s: 1280 / 1024;
+}
+#style-v1Zi6.style-v1Zi6 {
+  aspect-ratio: 5 / 4;
+}
+#style-xCtnO.style-xCtnO {
+  background-image: url('https://a.storyblok.com/f/338913/1280x1024/c06fa1b962/panamera-desktop_5-4.jpg/m/1280x1024/filters:format(webp)');
+}
+#style-2Ox3S.style-2Ox3S {
+  --pcom-background-video-width-multiplier: 1.2437193661735413;
+  --pcom-video-aspect-ratio-base: 1280 / 1024;
+  --pcom-video-aspect-ratio-s: 1280 / 1024;
+}
+#style-59lj3.style-59lj3 {
+  aspect-ratio: 5 / 4;
+}
+#style-o81bt.style-o81bt {
+  background-image: url('https://a.storyblok.com/f/338913/1280x1024/3debd00362/macan-desktop_5-4.jpg/m/1280x1024/filters:format(webp)');
+}
+#style-kTZ1A.style-kTZ1A {
+  --pcom-background-video-width-multiplier: 1.2437193661735413;
+  --pcom-video-aspect-ratio-base: 1280 / 1024;
+  --pcom-video-aspect-ratio-s: 1280 / 1024;
+}
+#style-trbej.style-trbej {
+  aspect-ratio: 5 / 4;
+}
+#style-4RRLm.style-4RRLm {
+  background-image: url('https://a.storyblok.com/f/338913/1280x1024/e14fddb832/cayenne-desktop_5-4.jpg/m/1280x1024/filters:format(webp)');
+}
+/* These were inline style tags. Uses id+class to override almost everything */
+#style-49Tmx.style-49Tmx {
+  --pcom-background-video-width-multiplier: 1.2702292650033713;
+  --pcom-video-aspect-ratio-base: 1280 / 1024;
+  --pcom-video-aspect-ratio-s: 1280 / 1024;
+}
+#style-5Zo7Y.style-5Zo7Y {
+  aspect-ratio: 5 / 4;
+}
+#style-lFJiY.style-lFJiY {
+  background-image: url('https://a.storyblok.com/f/338913/1280x1024/b7f3c2d593/911-desktop_5-4.jpg/m/1280x1024/filters:format(webp)');
+}
+#style-DHa5v.style-DHa5v {
+  --pcom-background-video-width-multiplier: 1.218293378056935;
+  --pcom-video-aspect-ratio-base: 1280 / 1024;
+  --pcom-video-aspect-ratio-s: 1280 / 1024;
+}
+#style-UNSUt.style-UNSUt {
+  aspect-ratio: 5 / 4;
+}
+#style-ghDtQ.style-ghDtQ {
+  background-image: url('https://a.storyblok.com/f/338913/1280x1024/f8ad827507/718-desktop_5-4.jpg/m/1280x1024/filters:format(webp)');
+}
+#style-bM2cQ.style-bM2cQ {
+  --pcom-background-video-width-multiplier: 1.2437193661735413;
+  --pcom-video-aspect-ratio-base: 1280 / 1024;
+  --pcom-video-aspect-ratio-s: 1280 / 1024;
+}
+#style-8QNgm.style-8QNgm {
+  aspect-ratio: 5 / 4;
+}
+#style-8eWsM.style-8eWsM {
+  background-image: url('https://a.storyblok.com/f/338913/1280x1024/e178b7a186/taycan-desktop_5-4.jpg/m/1280x1024/filters:format(webp)');
+}
+#style-twI5v.style-twI5v {
+  --pcom-background-video-width-multiplier: 1.2437193661735413;
+  --pcom-video-aspect-ratio-base: 1280 / 1024;
+  --pcom-video-aspect-ratio-s: 1280 / 1024;
+}
+#style-kZcHk.style-kZcHk {
+  aspect-ratio: 5 / 4;
+}
+#style-8iii4.style-8iii4 {
+  background-image: url('https://a.storyblok.com/f/338913/1280x1024/c06fa1b962/panamera-desktop_5-4.jpg/m/1280x1024/filters:format(webp)');
+}
+#style-9reBX.style-9reBX {
+  --pcom-background-video-width-multiplier: 1.2437193661735413;
+  --pcom-video-aspect-ratio-base: 1280 / 1024;
+  --pcom-video-aspect-ratio-s: 1280 / 1024;
+}
+#style-4lUto.style-4lUto {
+  aspect-ratio: 5 / 4;
+}
+#style-jJK29.style-jJK29 {
+  background-image: url('https://a.storyblok.com/f/338913/1280x1024/3debd00362/macan-desktop_5-4.jpg/m/1280x1024/filters:format(webp)');
+}
+#style-SJjoV.style-SJjoV {
+  --pcom-background-video-width-multiplier: 1.2437193661735413;
+  --pcom-video-aspect-ratio-base: 1280 / 1024;
+  --pcom-video-aspect-ratio-s: 1280 / 1024;
+}
+#style-hq9Gd.style-hq9Gd {
+  aspect-ratio: 5 / 4;
+}
+#style-vT2yH.style-vT2yH {
+  background-image: url('https://a.storyblok.com/f/338913/1280x1024/e14fddb832/cayenne-desktop_5-4.jpg/m/1280x1024/filters:format(webp)');
+}

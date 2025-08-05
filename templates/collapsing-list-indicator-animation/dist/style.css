@@ -1,0 +1,88 @@
+body {
+  padding: 2em;
+  background-color: #f5f5f5;
+  color: #444;
+}
+.page {
+  max-width: 30em;
+  margin: auto;
+}
+.page h1 {
+  text-align: center;
+}
+.nav {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+}
+.nav .nav-item {
+  padding: 1em 1em;
+  position: relative;
+  overflow: hidden;
+  cursor: pointer;
+}
+.nav .nav-item + .nav-item {
+  border-top: 1px solid #ddd;
+}
+.nav .nav-item a {
+  text-decoration: none;
+  color: #12c777;
+}
+.nav .nav-item a:hover,
+.nav .nav-item a:focus {
+  color: #c76712;
+}
+.nav .nav-item .nav-indicator {
+  position: absolute;
+  right: 1em;
+}
+.nav--primary {
+  border: 1px solid #ddd;
+  margin-bottom: 2em;
+}
+.nav--primary .nav-item.is-active path {
+  stroke-dashoffset: -15;
+}
+.nav--secondary {
+  overflow: hidden;
+  margin-top: 1em;
+  will-change: height;
+  transition: height 0.3s, margin-top 0.3s;
+}
+.is-collapsed .nav--secondary {
+  margin-top: 0;
+  height: 0 !important;
+}
+.nav--secondary .nav-item {
+  padding: 0.3em 1em;
+}
+.nav--secondary .nav-item + .nav-item {
+  border: none;
+}
+.nav--primary svg.nav-indicator path {
+  fill: none;
+  stroke: #aaa;
+  stroke-linecap: round;
+  stroke-width: 2;
+  stroke-dasharray: 29 40;
+  transition: stroke-dashoffset 0.3s;
+}
+.nav--alt svg.nav-indicator--alt {
+  transform: translateY(-20%);
+  transition: transform 0.2s;
+}
+.nav--alt svg.nav-indicator--alt path {
+  fill: none;
+  stroke: #aaa;
+  stroke-linecap: square;
+  stroke-width: 2;
+  stroke-dasharray: 14 40;
+  stroke-dashoffset: -15;
+  transition: stroke-dashoffset 0.3s;
+}
+.nav--alt .nav-item.is-active svg {
+  transform: translateY(0);
+}
+.nav--alt .nav-item.is-active svg path {
+  stroke-dashoffset: 0;
+}

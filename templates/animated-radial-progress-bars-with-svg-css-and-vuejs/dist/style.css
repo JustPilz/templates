@@ -1,0 +1,57 @@
+@import url("https://fonts.googleapis.com/css?family=Montserrat");
+body {
+  font-family: "Montserrat", sans-serif;
+}
+
+.progress-circle {
+  max-width: 100px;
+  max-height: 100px;
+  width: 100%;
+  transform: scaleX(-1) rotate(-55deg);
+}
+.progress-circle__percent {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+.progress-circle__container {
+  display: inline-block;
+  position: relative;
+}
+.progress-circle__path {
+  transition: 0.5s ease-in-out all;
+}
+.progress-circle__button {
+  text-decoration: none;
+  margin-top: 24px;
+  margin-left: 24px;
+  background: #008080;
+  color: white;
+  padding: 18px 24px;
+  border-radius: 4px;
+  transition: 0.25s linear background;
+}
+.progress-circle__button:hover {
+  cursor: pointer;
+  background: #006767;
+  transition: 0.25s linear background;
+}
+
+.container {
+  display: flex;
+  min-height: 100vh;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+}
+
+@media screen and (min-width: 500px) {
+  .container {
+    flex-direction: row;
+  }
+
+  .progress-circle__button {
+    margin-top: 0;
+  }
+}

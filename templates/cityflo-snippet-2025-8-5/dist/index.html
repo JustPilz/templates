@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, minimum-scale=1"
+    />
+    <link rel="stylesheet" href="./snipped.css" />
+  </head>
+  <body>
+    <div
+      class="row-start-2 row-end-2 md:max-w-prose snipcss-jlnlN"
+      data-astro-cid-vlpmbdav=""
+    >
+      <div
+        data-downloadurl="https://cityfloapp.onelink.me/NpzM/85d5f4dc"
+        data-astro-cid-ynxt4bbp=""
+      >
+        <ul class="home-titles grid relative" data-astro-cid-ynxt4bbp="">
+          <li class="absolute bottom-0" data-astro-cid-ynxt4bbp="">
+            <h1 class="heading p-0 leading-tight" data-astro-cid-ynxt4bbp="">
+              We make your ride to work
+              <span class="text-accent" data-astro-cid-ynxt4bbp=""
+                >stress-free</span
+              >
+            </h1>
+          </li>
+          <li class="absolute bottom-0" data-astro-cid-ynxt4bbp="">
+            <h1 class="heading p-0 leading-tight" data-astro-cid-ynxt4bbp="">
+              <span class="text-accent" data-astro-cid-ynxt4bbp=""
+                >Comfort of your car</span
+              >, without the driving
+            </h1>
+          </li>
+          <li class="absolute bottom-0" data-astro-cid-ynxt4bbp="">
+            <h1
+              class="heading p-0 leading-tight text-in text-out"
+              data-astro-cid-ynxt4bbp=""
+            >
+              Doorstep to office desk,
+              <span class="text-accent" data-astro-cid-ynxt4bbp="">direct</span
+              >.
+            </h1>
+          </li>
+          <li class="absolute bottom-0" data-astro-cid-ynxt4bbp="">
+            <h1
+              class="heading p-0 leading-tight text-in"
+              data-astro-cid-ynxt4bbp=""
+            >
+              Express rides. As
+              <span class="text-accent" data-astro-cid-ynxt4bbp=""
+                >fast as a car</span
+              >.
+            </h1>
+          </li>
+          <li class="absolute bottom-0" data-astro-cid-ynxt4bbp="">
+            <h1 class="heading p-0 leading-tight" data-astro-cid-ynxt4bbp="">
+              <span class="text-accent" data-astro-cid-ynxt4bbp=""
+                >On-time</span
+              >
+              buses, every 20 minutes
+            </h1>
+          </li>
+          <li class="absolute bottom-0" data-astro-cid-ynxt4bbp="">
+            <h1 class="heading p-0 leading-tight" data-astro-cid-ynxt4bbp="">
+              <span class="text-accent" data-astro-cid-ynxt4bbp=""
+                >Flexible plans</span
+              >
+              for all work schedules
+            </h1>
+          </li>
+          <li class="absolute bottom-0" data-astro-cid-ynxt4bbp="">
+            <h1 class="heading p-0 leading-tight" data-astro-cid-ynxt4bbp="">
+              <span class="text-accent" data-astro-cid-ynxt4bbp=""
+                >Reclaim</span
+              >
+              your commute time
+            </h1>
+          </li>
+          <li class="bottom-0" data-astro-cid-ynxt4bbp="">
+            <h1
+              class="heading p-0 leading-tight invisible"
+              data-astro-cid-ynxt4bbp=""
+            >
+              <span class="text-accent" data-astro-cid-ynxt4bbp=""
+                >Flexible plans</span
+              >
+              for all work schedules
+            </h1>
+          </li>
+        </ul>
+      </div>
+      <p class="landing-content mb-6 font-normal" data-astro-cid-ynxt4bbp="">
+        Comfortable Home to Office bus rides
+      </p>
+      <div
+        class="grid grid-cols-[auto_auto] md:grid-cols-[auto_auto_1fr] gap-x-4"
+        data-astro-cid-vlpmbdav=""
+      >
+        <a
+          id="find-my-bus-landing"
+          class="btn btn-white gtm-gtm-nav-in"
+          href="#find-my-bus"
+          data-astro-cid-ynxt4bbp=""
+          >Find my bus</a
+        ><a
+          id="download-the-app-landing"
+          data-gtm=""
+          data-downloadurl="https://cityfloapp.onelink.me/NpzM/85d5f4dc"
+          data-gtm-param-event="click"
+          data-gtm-param-value="download-the-app-landing"
+          class="btn btn-yellow gtm-nav-out"
+          href="https://cityfloapp.onelink.me/NpzM/85d5f4dc"
+          rel="noopener external"
+          data-astro-cid-ynxt4bbp=""
+          >Download the app
+        </a>
+      </div>
+    </div>
+
+    <script>
+      // Основной код
+      const headings = document.querySelectorAll(
+        'h1.heading.p-0:not(.invisible)'
+      );
+      const invisibleLi = document.querySelector('li.invisible');
+      const totalHeadings = headings.length;
+      console.info({ totalHeadings });
+      let currentIndex = 0;
+      let previousIndex = 0;
+      // Функция для анимации текста
+      function animateText() {
+        // Удаляем классы у всех элементов, кроме текущего
+        for (let i = 0; i < totalHeadings; i++) {
+          if (previousIndex !== i) {
+            headings[i].classList.remove('text-in', 'text-out');
+          }
+        }
+        // Получаем индекс предыдущего элемента
+        const prevElementIndex =
+          currentIndex === 0 ? totalHeadings - 1 : currentIndex - 1;
+        // Добавляем анимацию выхода для предыдущего элемента
+        if (headings[prevElementIndex].classList.contains('text-in')) {
+          headings[prevElementIndex].classList.add('text-out');
+        }
+        // Добавляем анимацию входа для текущего элемента
+        headings[currentIndex].classList.add('text-in');
+        // Обновляем индексы
+        previousIndex = currentIndex;
+        currentIndex = (currentIndex + 1) % totalHeadings;
+      }
+      // Инициализация при загрузке страницы
+      window.onload = () => {
+        // Запускаем первую анимацию
+        animateText();
+        // Показываем скрытый элемент через 4 секунды
+        setTimeout(() => {
+          invisibleLi?.classList.remove('invisible');
+        }, 4000);
+        // Запускаем анимацию каждые 4 секунды
+        setInterval(() => animateText(), 4000);
+      };
+    </script>
+  </body>
+</html>

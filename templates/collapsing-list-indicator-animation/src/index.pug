@@ -1,0 +1,29 @@
+- var items = ['Packages', 'Themes', 'Documentation']
+- var subs = ['Color', 'Write', 'Map', 'Linter', 'Picker', 'Emmet']
+.page
+	h1 Collapsing list
+	
+	h2 Version one
+	ul.nav.nav--primary
+		each item in items
+			li.nav-item.nav-item--primary
+				.nav-label= item
+					svg.nav-indicator(width="22", height="22", viewbox="0 0 26 26")
+						path(d="M11,1 L21,11 L11,21 L1,11")
+				ul.nav.nav--secondary
+					for sub in subs
+						li.nav-item
+							a(href='#')= sub
+	
+	h2 Version two
+	ul.nav.nav--primary.nav--alt
+		each item in items
+			li.nav-item.nav-item--primary
+				.nav-label= item
+					svg.nav-indicator.nav-indicator--alt(width="22", height="22", viewbox="0 0 26 26")
+						path(d="M11,1 L21,11 L11,21 L1,11")
+						path(d="M11,1 L1,11 L11,21 L1,11")
+				ul.nav.nav--secondary
+					for sub in subs
+						li.nav-item
+							a(href='#')= sub
