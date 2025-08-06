@@ -1,0 +1,10 @@
+#!/usr/bin/env sh
+
+node generateTemplatesList.js
+
+git add templates.json
+
+if [ $? -ne 0 ]; then
+  echo "❌ Pre-commit hook failed. Commit aborted."
+  exit 1
+fi
